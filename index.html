@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Prince 365 Presents 508 · 365 Small Club · The Epic Sequel</title>
+<meta name="description" content="June 1, 2027 · Smorgies Pub, formerly the 508. Starring DJ Lenka Paris, music from Peter Bravestrong. Rated F for Funk.">
+<meta property="og:title" content="Prince 365 Presents 508">
+<meta property="og:image" content="assets/poster-2027-official.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* Colours: change these four lines to re-theme the whole page */
+:root{--bg:#07020c;--fg:#f4eefb;--mute:#9b8fb0;--acc:#b57bff;--line:#2a1f3a;--card:#150c22;--w:min(44vw,290px,calc((100svh - 150px)/2.05))}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--fg);font:400 17px/1.5 "Inter Tight",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,video{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1240px;margin:auto;padding:0 20px}
+.top{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top)) 20px 14px;background:rgba(7,2,12,.72);backdrop-filter:blur(14px)}
+.top b{font-weight:800;letter-spacing:-.03em;font-size:20px}
+.top div{display:flex;gap:26px;align-items:center;font-weight:500}
+.top div a:not(.btn){display:none;color:var(--mute)}
+.top div a:hover{color:var(--fg)}
+@media(min-width:800px){.top div a:not(.btn){display:inline}}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:99px;border:1px solid var(--fg);font-weight:600;font-size:16px;transition:.2s;cursor:pointer;background:none;color:var(--fg);font-family:inherit}
+.btn.p{background:var(--fg);color:var(--bg)}
+.btn:hover{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.top .btn{padding:8px 16px;font-size:15px}
+.hero{padding:calc(92px + env(safe-area-inset-top)) 0 40px}
+h1{font-weight:800;font-size:clamp(80px,26vw,340px);line-height:.8;letter-spacing:-.065em}
+h1 span{display:block}
+.hm{display:grid;gap:22px;margin:34px 0}
+@media(min-width:800px){.hm{grid-template-columns:1fr 1fr;align-items:end}}
+.eye{color:var(--mute);font-size:16px}
+.lead{font-size:clamp(24px,3.4vw,38px);line-height:1.15;letter-spacing:-.025em;font-weight:500;max-width:22em}
+.cta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.cnt{margin-top:16px;color:var(--mute);font-size:15px}.cnt b{color:var(--acc)}
+.media{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/3;background:linear-gradient(135deg,#2b1250,#07020c)}
+.media video{width:100%;height:100%;object-fit:cover}
+.snd{position:absolute;right:14px;bottom:14px;padding:8px 14px;border-radius:99px;border:0;background:rgba(7,2,12,.7);color:var(--fg);font:600 14px inherit;font-family:inherit;cursor:pointer;backdrop-filter:blur(8px)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:32px 20px;padding:64px 0 24px}
+@media(min-width:800px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stats p.t{grid-column:1/-1;color:var(--mute)}
+.stats b{display:block;font-size:clamp(60px,10vw,132px);font-weight:800;letter-spacing:-.05em;line-height:.95}
+.stats span{color:var(--mute);font-size:16px}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:80px 0 22px}
+h2{font-size:clamp(38px,7vw,88px);font-weight:800;letter-spacing:-.045em;line-height:.95}
+.sh a{color:var(--mute);font-weight:500;white-space:nowrap}.sh a:hover{color:var(--acc)}
+.row{display:grid;grid-template-columns:34px 1fr 92px;gap:16px;align-items:center;padding:22px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row .n{color:var(--mute);font-weight:500;align-self:start;padding-top:4px}
+.row small{color:var(--acc);font-weight:600;font-size:14px}
+.row h3{font-size:clamp(24px,3.4vw,44px);letter-spacing:-.035em;line-height:1.05;font-weight:700;transition:.2s}
+.row p{color:var(--mute);font-size:16px;margin-top:4px;max-width:34em}
+.row .th{aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:var(--card)}
+.row .th img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.row .v{display:none;font-weight:600}
+.row:hover h3,.row:hover .v{color:var(--acc)}.row:hover img{transform:scale(1.07)}
+@media(min-width:800px){.row{grid-template-columns:50px 1fr 170px 90px}.row .v{display:block;text-align:right}}
+.do{display:grid;gap:0}
+@media(min-width:900px){.do{grid-template-columns:repeat(4,1fr);gap:20px}}
+.do div{padding:20px 0 28px;border-top:1px solid var(--line)}
+.do i{font-style:normal;color:var(--mute);font-weight:500}
+.do h3{font-size:30px;letter-spacing:-.035em;margin:34px 0 8px;line-height:1.05}
+.do p{color:var(--mute);font-size:16px}
+.mq{overflow:hidden;margin:72px 0 0;border-block:1px solid var(--line);padding:22px 0}
+.mq>div{display:flex;width:max-content;animation:m 38s linear infinite}
+.mq span{font-size:clamp(28px,5vw,60px);font-weight:700;letter-spacing:-.035em;padding-right:52px;white-space:nowrap}
+@keyframes m{to{transform:translateX(-50%)}}
+.mt{color:var(--mute);margin:72px 0 0}
+.cta{padding:96px 0 110px;text-align:center}
+.cta h2{font-size:clamp(46px,10vw,150px);margin-bottom:18px}
+.cta p{color:var(--mute);max-width:26em;margin:0 auto 28px}
+form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:640px;margin:auto}
+form input{flex:1 1 200px;padding:14px 20px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:inherit;font-size:16px}
+.msg{width:100%;color:var(--mute);font-size:15px;min-height:1.5em}
+/* ---------- foldable phone ---------- */
+.fold{height:270vh;position:relative;--p:0}
+.stage{position:sticky;top:0;height:100svh;display:grid;place-items:center;overflow:hidden;background:radial-gradient(60% 50% at 50% 50%,rgba(150,70,255,.28),transparent 70%)}
+.phone{position:relative;width:calc(var(--w)*2);height:calc(var(--w)*2.05);perspective:1800px;transform:translateX(calc(var(--w)*.5*(1 - var(--p))))}
+.half{position:absolute;top:0;width:var(--w);height:100%;font-size:max(9.5px,calc(var(--w)/17))}
+.L{left:0}
+.R{left:var(--w);transform-origin:0 50%;transform-style:preserve-3d;transform:translateZ(2px) rotateY(calc(-180deg*(1 - var(--p))))}
+.face{position:absolute;inset:0;overflow:hidden;padding:1.5em 1.3em;border:5px solid #1d1528;background:#0c0714;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column}
+.L .face{border-radius:2.6em .9em .9em 2.6em;background:linear-gradient(rgba(7,2,12,.55),rgba(7,2,12,.9)),url(assets/fitz-and-lenka.jpg) center/cover #0c0714;align-items:center;text-align:center}
+.R .front{border-radius:.9em 2.6em 2.6em .9em}
+.R .back{border-radius:2.6em .9em .9em 2.6em;transform:rotateY(180deg);background:linear-gradient(rgba(7,2,12,.1),rgba(7,2,12,.88) 70%),url(assets/poster-2027-official.jpg) center/cover #0c0714}
+.sb{display:flex;justify-content:space-between;width:100%;font-weight:600;font-size:.95em}
+.clock{font-size:4.2em;font-weight:800;letter-spacing:-.06em;line-height:1;margin-top:1.1em}
+.face small{color:rgba(244,238,251,.7);font-size:.95em}
+.nt{display:block;margin-top:.7em;padding:.8em .9em;border-radius:1.1em;background:rgba(244,238,251,.14);backdrop-filter:blur(10px);line-height:1.25}
+.nt b{display:block}.nt span{font-size:.9em;color:rgba(244,238,251,.75)}
+.back .nt:first-of-type{margin-top:auto}
+.av{width:6.4em;height:6.4em;border-radius:50%;object-fit:cover;margin:3.4em 0 1em;border:3px solid var(--acc)}
+.L h4{font-size:1.7em;letter-spacing:-.03em;line-height:1.1}
+.slide{margin-top:auto;width:100%;padding:1em;border-radius:99px;background:rgba(244,238,251,.16);font-weight:600;position:relative}
+.slide:after{content:"";position:absolute;left:.4em;top:.4em;bottom:.4em;aspect-ratio:1;border-radius:50%;background:#3fd16f}
+.pn{display:flex;flex-direction:column;gap:.3em;margin-top:2.4em}
+.pn a{font-size:2.1em;font-weight:800;letter-spacing:-.04em;line-height:1.15}.pn a:hover{color:var(--acc)}
+.soc{margin-top:auto;display:flex;flex-direction:column;gap:.35em;font-weight:600}
+.soc a{color:var(--acc)}
+.hint{position:absolute;bottom:calc(22px + env(safe-area-inset-bottom));left:0;right:0;text-align:center;color:var(--mute);opacity:calc(1 - var(--p)*5)}
+footer{border-top:1px solid var(--line);padding:56px 0 calc(40px + env(safe-area-inset-bottom))}
+footer .big{font-size:clamp(44px,12vw,170px);font-weight:800;letter-spacing:-.06em;line-height:.9;margin-bottom:36px}
+.fr{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--mute);margin-bottom:28px}
+.fr div{display:flex;gap:20px;flex-wrap:wrap}.fr a:hover{color:var(--fg)}
+footer img{height:56px;width:auto;margin-bottom:20px}
+.fine{color:var(--mute);font-size:14px;max-width:44em}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mq>div{animation:none}}
+</style>
+</head>
+<body id="top">
+<header class="top"><b>Prince 365®</b><div><a href="#timeline">Timeline</a><a href="#lineup">Lineup</a><a href="#fold">Contact</a><a class="btn p" href="#notify">Notify me</a></div></header>
+
+<main class="wrap hero">
+ <h1><span>Prince</span><span>365</span></h1>
+ <div class="hm">
+  <div><p class="eye">Prince 365 Studios presents 508 — Minnesota</p>
+  <p class="cnt">Save the date: June 1, 2027 · <b id="d">—</b> days to go</p></div>
+  <div><p class="lead">For one night, Smorgies Pub, formerly the 508, becomes the 508 once again.</p>
+  <div class="cta-row"><a class="btn p" href="#lineup">See the lineup ↗</a><a class="btn" href="#notify">Save the date</a></div></div>
+ </div>
+ <div class="media"><video id="v" src="assets/prince365-web.mp4" poster="assets/hero-fitz-508.jpg" autoplay muted loop playsinline></video><button class="snd" id="snd" type="button">Tap for sound</button></div>
+
+ <div class="stats">
+  <p class="t">Since 2018 in numbers</p>
+  <div><b>33</b><span>Clubhouse rooms</span></div>
+  <div><b>13</b><span>Purple Versus battles</span></div>
+  <div><b>18</b><span>Hour Clubhouse marathon</span></div>
+  <div><b>2</b><span>Fan trips: Minneapolis and L.A.</span></div>
+ </div>
+
+ <div class="sh" id="timeline"><h2>The timeline</h2><a href="https://www.instagram.com/prince365celebrate/">All moments ↗</a></div>
+ <div>
+  <a class="row" href="assets/tl-chibal-began.jpg"><span class="n">01</span><div><small>The beginning</small><h3>Where It All Began</h3><p>Chi’Bal Mexican Kitchen.</p></div><div class="th"><img src="assets/tl-chibal-began.jpg" alt="Chi’Bal Mexican Kitchen" loading="lazy"></div><span class="v">View ↗</span></a>
+  <a class="row" href="assets/flyer-2018-web.jpg"><span class="n">02</span><div><small>2018 · Meet and greet</small><h3>Late Night Pancakes</h3><p>A late-night fan meet-and-greet with Prince’s inner circle at Perkins, Chanhassen, during Celebration week.</p></div><div class="th"><img src="assets/flyer-2018-web.jpg" alt="2018 Late Night Pancakes flyer" loading="lazy"></div><span class="v">View ↗</span></a>
+  <a class="row" href="assets/tl-sold-out-2020.jpg"><span class="n">03</span><div><small>2019 · Sold out</small><h3>The Epic Party at the 508</h3><p>The night fans still talk about.</p></div><div class="th"><img src="assets/tl-sold-out-2020.jpg" alt="Sold out: 508, Perkins and Chanhassen Cinema" loading="lazy"></div><span class="v">View ↗</span></a>
+  <a class="row" href="assets/clubhouse-17-club-prince365-badges-minneapolis-takeover.jpg"><span class="n">04</span><div><small>2021 · Clubhouse</small><h3>Club Prince 365</h3><p>The Minneapolis Takeover, October 21st–24th, and weekly rooms in the living room.</p></div><div class="th"><img src="assets/clubhouse-17-club-prince365-badges-minneapolis-takeover.jpg" alt="Club Prince 365 Minneapolis Takeover badges" loading="lazy"></div><span class="v">View ↗</span></a>
+  <a class="row" href="assets/tl-tafkap-party-2023.jpg"><span class="n">05</span><div><small>2023 · Party</small><h3>The TAFKAP Party</h3><p>With DJ Lenka Paris at Chanhassen Brewery, June 7.</p></div><div class="th"><img src="assets/tl-tafkap-party-2023.jpg" alt="TAFKAP Party flyer" loading="lazy"></div><span class="v">View ↗</span></a>
+  <a class="row" href="#notify"><span class="n">06</span><div><small>2027 · Coming soon</small><h3>365 Small Club: The Epic Sequel</h3><p>Back where it all began. June 1st, Smorgies Pub.</p></div><div class="th"><img src="assets/poster-2027-official.jpg" alt="Official 2027 poster" loading="lazy"></div><span class="v">Notify me ↗</span></a>
+ </div>
+
+ <div class="sh" id="lineup"><h2>On the bill</h2><a href="#notify">Rated F for Funk</a></div>
+ <div class="do">
+  <div><i>01</i><h3>DJ Lenka Paris</h3><p>Starring. World famous, with an international following, and she lives right here in Minneapolis.</p></div>
+  <div><i>02</i><h3>Peter Bravestrong</h3><p>Music from the GOAT. The B-sides and deep cuts, all night.</p></div>
+  <div><i>03</i><h3>Fitz, The C.E.O.</h3><p>Your host. Creator of Prince 365 and host of the Club Prince 365 Clubhouse podcast.</p></div>
+  <div><i>04</i><h3>Smorgies Pub</h3><p>Formerly the 508. Tickets and info coming soon.</p></div>
+ </div>
+
+ <p class="mt">Special guests on Club Prince 365 and at our events</p>
+ <div class="mq"><div id="mq"><span>Liv Warfield</span><span>Afshin Shahidi</span><span>Monique Mannen</span><span>Latoya Gaines</span><span>Phil Simms</span><span>Duane Tudahl</span><span>Laura Tiebert</span><span>Kim Berry</span><span>Daniel D’Or</span></div></div>
+
+ <section class="cta" id="notify">
+  <h2>Do not hesitate.</h2>
+  <p>Drop your email and be first to know when tickets for 365 Small Club drop.</p>
+  <form id="f"><input name="name" placeholder="Name (optional)" autocomplete="name"><input name="email" type="email" required placeholder="Email address" autocomplete="email"><button class="btn p" type="submit">Get notified ↗</button><p class="msg" role="status">We’ll only use your email for Prince 365 event news.</p></form>
+ </section>
+</main>
+
+<section class="fold" id="fold" aria-label="Contact">
+ <div class="stage">
+  <div class="phone">
+   <div class="half L"><div class="face"><div class="sb"><span class="tm"></span><span>5G</span></div>
+    <img class="av" src="assets/hero-fitz-508.jpg" alt="Fitz in his Prince 365 jacket">
+    <h4>Fitz, The C.E.O.</h4><small>Incoming call · about the 508</small>
+    <a class="slide" href="#notify">✆ slide to talk</a></div></div>
+   <div class="half R">
+    <div class="face front"><div class="sb"><span class="tm"></span><span>5G</span></div>
+     <div class="pn"><a href="#top">Home</a><a href="#timeline">Timeline</a><a href="#lineup">Lineup</a><a href="#notify">Notify</a></div>
+     <div class="soc"><a href="https://www.instagram.com/prince365celebrate/">@prince365celebrate</a><a href="https://www.instagram.com/clubprince365/">@clubprince365</a></div></div>
+    <div class="face back"><div class="sb"><span class="tm"></span><span>5G</span></div>
+     <div class="clock tm"></div><small>Prince 365 · Minnesota</small>
+     <a class="nt" href="#lineup"><b>508 is back</b><span>Smorgies Pub · June 1, 2027 · now</span></a>
+     <a class="nt" href="#notify"><b>Tickets and info</b><span>Coming soon</span></a></div>
+   </div>
+  </div>
+  <p class="hint">Scroll to unfold</p>
+ </div>
+</section>
+
+<footer><div class="wrap">
+ <p class="big">We never close!</p>
+ <div class="fr"><span>Prince 365 Studios · Hosted by Fitz, The C.E.O.</span><div><a href="#top">Home</a><a href="#timeline">Timeline</a><a href="#lineup">Lineup</a><a href="#notify">Notify</a></div></div>
+ <img src="assets/purple-advisory.png" alt="Purple Advisory: Explicit Funk Content">
+ <p class="fine">Prince 365 is a fan celebration. Promo video, stills and posters © Prince 365 Studios. Event photos courtesy of the Prince 365 family.</p>
+</div></footer>
+
+<script>
+(function(){
+var NOTIFY_URL=""; // paste your signup endpoint here (the form posts JSON: name, email)
+var $=function(i){return document.getElementById(i)},fold=$("fold"),still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function unfold(){var h=(fold.offsetHeight-innerHeight)*.8,p=still?1:Math.min(1,Math.max(0,-fold.getBoundingClientRect().top/h));fold.style.setProperty("--p",(p*p*(3-2*p)).toFixed(4))}
+addEventListener("scroll",unfold,{passive:true});addEventListener("resize",unfold);unfold();
+function clock(){var t=new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit",hour12:false});document.querySelectorAll(".tm").forEach(function(e){e.textContent=t})}
+clock();setInterval(clock,3e4);
+$("d").textContent=Math.max(0,Math.ceil((new Date(2027,5,1)-Date.now())/864e5));
+var m=$("mq");m.innerHTML+=m.innerHTML;
+$("snd").onclick=function(){var v=$("v");v.muted=!v.muted;this.textContent=v.muted?"Tap for sound":"Mute"};
+$("f").onsubmit=function(e){e.preventDefault();var f=this,msg=f.querySelector(".msg");
+ if(!NOTIFY_URL){msg.textContent="Signup isn’t connected yet. Check back soon.";return}
+ fetch(NOTIFY_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.fromEntries(new FormData(f)))})
+ .then(function(r){msg.textContent=r.ok?"You’re on the list. We never close.":"Something went wrong. Try again.";if(r.ok)f.reset()})
+ .catch(function(){msg.textContent="Something went wrong. Try again."})};
+})();
+</script>
+</body>
+</html>
