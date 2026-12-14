@@ -77,8 +77,8 @@
     const s = v.currentTime; clock.textContent = `SP ${pad(s / 3600)}:${pad(s / 60 % 60)}:${pad(s % 60)}`;
   });
 
-  /* Countdown to June 1 2027 (Minneapolis, CDT) */
-  const target = new Date('2027-06-01T20:00:00-05:00').getTime();
+  /* Countdown to June 2 2027 (Minneapolis, CDT) */
+  const target = new Date('2027-06-02T20:00:00-05:00').getTime();
   const els = { d: $('#cdD'), h: $('#cdH'), m: $('#cdM'), s: $('#cdS') };
   const set = (el, val) => { if (el.textContent !== val) { el.textContent = val; el.classList.remove('tick'); void el.offsetWidth; el.classList.add('tick'); } };
   const tick = () => {

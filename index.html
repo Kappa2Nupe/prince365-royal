@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Prince 365 Presents 508 · 365 Small Club · The Epic Sequel</title>
-<meta name="description" content="June 1, 2027 · Smorgies Pub, formerly the 508. Starring DJ Lenka Paris, music from Peter Bravestrong. Rated F for Funk.">
+<meta name="description" content="June 2, 2027 · Smorgies Pub, formerly the 508. Starring DJ Lenka Paris, music from Peter Bravestrong. Rated F for Funk.">
 <meta property="og:title" content="Prince 365 Presents 508">
 <meta property="og:image" content="assets/poster-2027-official.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -120,7 +120,7 @@ footer img{height:56px;width:auto;margin-bottom:20px}
  <h1><span>Prince</span><span>365</span></h1>
  <div class="hm">
   <div><p class="eye">Prince 365 Studios presents 508 — Minnesota</p>
-  <p class="cnt">Save the date: June 1, 2027 · <b id="d">—</b> days to go</p></div>
+  <p class="cnt">Save the date: June 2, 2027 · <b id="d">—</b> days to go</p></div>
   <div><p class="lead">For one night, Smorgies Pub, formerly the 508, becomes the 508 once again.</p>
   <div class="cta-row"><a class="btn p" href="#lineup">See the lineup ↗</a><a class="btn" href="#notify">Save the date</a></div></div>
  </div>
@@ -141,7 +141,7 @@ footer img{height:56px;width:auto;margin-bottom:20px}
   <a class="row" href="assets/tl-sold-out-2020.jpg"><span class="n">03</span><div><small>2019 · Sold out</small><h3>The Epic Party at the 508</h3><p>The night fans still talk about.</p></div><div class="th"><img src="assets/tl-sold-out-2020.jpg" alt="Sold out: 508, Perkins and Chanhassen Cinema" loading="lazy"></div><span class="v">View ↗</span></a>
   <a class="row" href="assets/clubhouse-17-club-prince365-badges-minneapolis-takeover.jpg"><span class="n">04</span><div><small>2021 · Clubhouse</small><h3>Club Prince 365</h3><p>The Minneapolis Takeover, October 21st–24th, and weekly rooms in the living room.</p></div><div class="th"><img src="assets/clubhouse-17-club-prince365-badges-minneapolis-takeover.jpg" alt="Club Prince 365 Minneapolis Takeover badges" loading="lazy"></div><span class="v">View ↗</span></a>
   <a class="row" href="assets/tl-tafkap-party-2023.jpg"><span class="n">05</span><div><small>2023 · Party</small><h3>The TAFKAP Party</h3><p>With DJ Lenka Paris at Chanhassen Brewery, June 7.</p></div><div class="th"><img src="assets/tl-tafkap-party-2023.jpg" alt="TAFKAP Party flyer" loading="lazy"></div><span class="v">View ↗</span></a>
-  <a class="row" href="#notify"><span class="n">06</span><div><small>2027 · Coming soon</small><h3>365 Small Club: The Epic Sequel</h3><p>Back where it all began. June 1st, Smorgies Pub.</p></div><div class="th"><img src="assets/poster-2027-official.jpg" alt="Official 2027 poster" loading="lazy"></div><span class="v">Notify me ↗</span></a>
+  <a class="row" href="#notify"><span class="n">06</span><div><small>2027 · Coming soon</small><h3>365 Small Club: The Epic Sequel</h3><p>Back where it all began. June 2nd, Smorgies Pub.</p></div><div class="th"><img src="assets/poster-2027-official.jpg" alt="Official 2027 poster" loading="lazy"></div><span class="v">Notify me ↗</span></a>
  </div>
 
  <div class="sh" id="lineup"><h2>On the bill</h2><a href="#notify">Rated F for Funk</a></div>
@@ -175,7 +175,7 @@ footer img{height:56px;width:auto;margin-bottom:20px}
      <div class="soc"><a href="https://www.instagram.com/prince365celebrate/">@prince365celebrate</a><a href="https://www.instagram.com/clubprince365/">@clubprince365</a></div></div>
     <div class="face back"><div class="sb"><span class="tm"></span><span>5G</span></div>
      <div class="clock tm"></div><small>Prince 365 · Minnesota</small>
-     <a class="nt" href="#lineup"><b>508 is back</b><span>Smorgies Pub · June 1, 2027 · now</span></a>
+     <a class="nt" href="#lineup"><b>508 is back</b><span>Smorgies Pub · June 2, 2027 · now</span></a>
      <a class="nt" href="#notify"><b>Tickets and info</b><span>Coming soon</span></a></div>
    </div>
   </div>
@@ -198,7 +198,7 @@ function unfold(){var h=(fold.offsetHeight-innerHeight)*.8,p=still?1:Math.min(1,
 addEventListener("scroll",unfold,{passive:true});addEventListener("resize",unfold);unfold();
 function clock(){var t=new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit",hour12:false});document.querySelectorAll(".tm").forEach(function(e){e.textContent=t})}
 clock();setInterval(clock,3e4);
-$("d").textContent=Math.max(0,Math.ceil((new Date(2027,5,1)-Date.now())/864e5));
+$("d").textContent=Math.max(0,Math.ceil((new Date(2027,5,2)-Date.now())/864e5));
 var m=$("mq");m.innerHTML+=m.innerHTML;
 $("snd").onclick=function(){var v=$("v");v.muted=!v.muted;this.textContent=v.muted?"Tap for sound":"Mute"};
 $("f").onsubmit=function(e){e.preventDefault();var f=this,msg=f.querySelector(".msg");
